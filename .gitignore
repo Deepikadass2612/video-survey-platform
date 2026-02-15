@@ -1,0 +1,24 @@
+# Python dependencies and environments
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.pytest_cache/
+
+# Node.js dependencies
+node_modules/
+.next/
+out/
+build/
+.env.local
+
+# Database/Storage
+*.db
+backend/data/*
+!backend/data/.gitkeep
+postgres_data/
+
+# OS files
+.DS_Store
+Thumbs.db
